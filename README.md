@@ -53,8 +53,8 @@ Files are in `codigo_R/resultados` after running the code.
 | Figures 3, 4 and 5 | `05_figuras_meta_analisis.R` | `fig_forest_C_dicotomicos`, `fig_forest_D_validacion`, `fig_forest_F_por_DE` |
 | Supplementary Figures S2, S3, S4 and S5 | `05_figuras_meta_analisis.R` | `fig_sensibilidades`, `fig_forest_G_TCGA`, `fig_forest_E_continuos`, `fig_funnel_D_F_G` |
 | Supplementary Figure S6 | `04_figura_LIHC.R` | `fig_S_LIHC` |
-| Proportional hazards tests (Section 3.6; Supplementary Material S2) | `codigo_Python/05_riesgos_proporcionales.py` | `codigo_Python/resultados/riesgos_proporcionales.csv` |
-| HRs per 1 SD (Section 2.7; Supplementary Material S2) | `codigo_Python/02_hr_por_de.py` | `codigo_Python/resultados/hr_por_de.csv` |
+| Proportional hazards tests (Section 3.6; Supplementary Material S1) | `codigo_Python/05_riesgos_proporcionales.py` | `codigo_Python/resultados/riesgos_proporcionales.csv` |
+| HRs per 1 SD (Section 2.7; Supplementary Material S1) | `codigo_Python/02_hr_por_de.py` | `codigo_Python/resultados/hr_por_de.csv` |
 
 ## Analysis codes
 
@@ -91,7 +91,7 @@ Comments, file names and column names are in Spanish.
 |---|---|
 | `analisis`, `nombre`, `modelo` | analysis code, name, model (`simple`: random effects; `multinivel`: three-level) |
 | `fila_id`, `fila` | row identifier; see `keys/hr_rows.csv` |
-| `estudio`, `autor`, `cohorte`, `tumor` | study (Study ID in Supplementary Material S2), first author, cohort, cancer |
+| `estudio`, `autor`, `cohorte`, `tumor` | study (Study ID in Supplementary Material S1), first author, cohort, cancer |
 | `N`, `n`; `eventos`, `muertes` | patients; events, deaths |
 | `yi`, `lnHR`; `sei`, `EE` | ln(HR); its standard error |
 | `grupo` | study or cohort that shares several HRs (third level of the model) |
@@ -108,8 +108,8 @@ Comments, file names and column names are in Spanish.
 ## Data
 
 - `keys/studies.csv`: the 56 studies in the review, with Study ID, PMID, cancer, eligibility and the pooled analyses they enter.
-- `keys/hr_rows.csv`: for each HR in the code, its sheet and row in Supplementary Material S2.
-- The full data extraction and the definition of every variable are in Supplementary Material S2 of the article.
+- `keys/hr_rows.csv`: for each HR in the code, its sheet and row in Supplementary Material S1.
+- The full data extraction and the definition of every variable are in Supplementary Material S1 of the article.
 - Expression and survival data are public (cBioPortal, NCBI GEO, ArrayExpress, ICGC, CGGA and UCSC Xena). They are not redistributed here: the scripts download them, except for a few files that must be downloaded by hand ([list](codigo_Python/README.md#files-to-download-by-hand)). Their own terms of use apply.
 
 ## Software tested

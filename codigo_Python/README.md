@@ -35,6 +35,6 @@ Save them in `datos/manuales/`. Rows that need a missing file are skipped and re
 | `estudio_34_Table2.RiskResult.xlsx` | `Table2.RiskResult.xlsx`, supplement of study 34 | 34 |
 | `TCGA-ESCA_xena_6_lncRNA.tsv` | UCSC Xena, GDC TCGA-ESCA, STAR FPKM: the six lncRNAs of study 68 and `sample_type.samples` | 68 |
 
-Study numbers are the Study IDs of Supplementary Material S2.
+Study numbers are the Study IDs of Supplementary Material S1.
 
 Data sources: NCBI GEO, cBioPortal (TCGA PanCancer Atlas, METABRIC), ArrayExpress (E-MTAB-1980), ICGC release 28 (LIRI-JP, BOCA-FR), CGGA and UCSC Xena. The study numbered 52 (Wei Q 2023) is not in the review and enters only one sensitivity analysis (F2).

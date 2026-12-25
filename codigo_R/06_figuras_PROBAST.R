@@ -1,5 +1,5 @@
 # Figuras de riesgo de sesgo (PROBAST), 183 mm de ancho: resumen y juicio por estudio.
-# datos/probast.csv tiene los juicios de la hoja PROBAST del Supplementary Material S2.
+# datos/probast.csv tiene los juicios de la hoja PROBAST del Supplementary Material S1.
 
 dir.create("resultados", showWarnings = FALSE)
 p <- read.csv("datos/probast.csv", encoding = "UTF-8")
