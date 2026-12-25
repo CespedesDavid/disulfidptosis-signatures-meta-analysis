@@ -1,0 +1,2 @@
+Place here the files that must be downloaded by hand. They are listed in codigo_Python/README.md.
+Deja aquí los archivos que se descargan a mano. La lista está en codigo_Python/README.md.

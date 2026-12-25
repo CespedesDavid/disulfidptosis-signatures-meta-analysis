@@ -1,0 +1,70 @@
+analisis,nombre,modelo,fila_id,estudio,autor,cohorte,N,eventos,yi,sei,grupo
+D4,D. Solo cohortes de 100 pacientes o más (posterior),multinivel (estudio/HR),6d,6,Ni L,GSE68465,432.0,229.0,0.421338457264455,0.141589007210137,E6
+D4,D. Solo cohortes de 100 pacientes o más (posterior),multinivel (estudio/HR),6h,6,Ni L,GSE31210,226.0,35.0,1.17371976115492,0.367648214536557,E6
+D4,D. Solo cohortes de 100 pacientes o más (posterior),multinivel (estudio/HR),19m,19,Zhou Y,CGGA_693,237.0,,0.415515443961666,0.144212706390322,E19
+D4,D. Solo cohortes de 100 pacientes o más (posterior),multinivel (estudio/HR),29c,29,Chen R,GSE84433,355.0,,0.636576829071551,0.172054859068314,E29
+D4,D. Solo cohortes de 100 pacientes o más (posterior),multinivel (estudio/HR),32e,32,Ren L,CheckMate 009/010/025 (Braun 2020),167.0,,0.536493370514569,0.193695658945023,E32
+D4,D. Solo cohortes de 100 pacientes o más (posterior),multinivel (estudio/HR),75b,75,Xu X,GSE13213,117.0,49.0,0.970778917158225,0.305370500377899,E75
+F5,F. Firma con el HR más bajo en cada cohorte compartida (posterior),multinivel (estudio/HR),58,41,Wang X,GSE14520,212.0,82.0,0.0200887095,0.1077325428,E41
+F5,F. Firma con el HR más bajo en cada cohorte compartida (posterior),multinivel (estudio/HR),3,11,Zhou Y,GSE13876,157.0,113.0,0.3480757187,0.0988526336,E11
+F5,F. Firma con el HR más bajo en cada cohorte compartida (posterior),multinivel (estudio/HR),4,11,Zhou Y,GSE26712,185.0,129.0,0.2866622756,0.089486717,E11
+F5,F. Firma con el HR más bajo en cada cohorte compartida (posterior),multinivel (estudio/HR),7,6,Ni L,GSE68465,442.0,236.0,0.1734630598,0.0683161338,E6
+F5,F. Firma con el HR más bajo en cada cohorte compartida (posterior),multinivel (estudio/HR),9,15,Zhong L,GSE31210,226.0,35.0,0.3401323311,0.1532634367,E15
+F5,F. Firma con el HR más bajo en cada cohorte compartida (posterior),multinivel (estudio/HR),12,19,Zhou Y,GSE13041,27.0,26.0,0.0389357057,0.2336648578,E19
+F5,F. Firma con el HR más bajo en cada cohorte compartida (posterior),multinivel (estudio/HR),85,69,Xiao Y,GSE39582,556.0,187.0,0.152975651,0.0700160526,E69
+F5,F. Firma con el HR más bajo en cada cohorte compartida (posterior),multinivel (estudio/HR),15,28,Jin T,GSE52903,55.0,21.0,0.550684496,0.2120499488,E28
+F5,F. Firma con el HR más bajo en cada cohorte compartida (posterior),multinivel (estudio/HR),65,49,Tang J,ICGC LIRI-JP,203.0,35.0,0.4666597922,0.1625607117,E49
+F5,F. Firma con el HR más bajo en cada cohorte compartida (posterior),multinivel (estudio/HR),42,32,Ren L,E-MTAB-1980,101.0,23.0,0.8314861158,0.1803091428,E32
+F5,F. Firma con el HR más bajo en cada cohorte compartida (posterior),multinivel (estudio/HR),43,33,Xu S,METABRIC,1979.0,1143.0,0.1637186439,0.0308137006,E33
+F5,F. Firma con el HR más bajo en cada cohorte compartida (posterior),multinivel (estudio/HR),44,33,Xu S,GSE103479,155.0,60.0,0.2556411104,0.1472066939,E33
+F5,F. Firma con el HR más bajo en cada cohorte compartida (posterior),multinivel (estudio/HR),45,33,Xu S,GSE17538,232.0,93.0,0.0950040208,0.1097277919,E33
+F5,F. Firma con el HR más bajo en cada cohorte compartida (posterior),multinivel (estudio/HR),46,33,Xu S,GSE13507,165.0,69.0,0.211628907,0.120815113,E33
+F5,F. Firma con el HR más bajo en cada cohorte compartida (posterior),multinivel (estudio/HR),47,33,Xu S,GSE84437,431.0,207.0,0.0620554569,0.069860401,E33
+F5,F. Firma con el HR más bajo en cada cohorte compartida (posterior),multinivel (estudio/HR),48,33,Xu S,GSE72094,398.0,113.0,0.3508551419,0.0968867941,E33
+F5,F. Firma con el HR más bajo en cada cohorte compartida (posterior),multinivel (estudio/HR),10,6,Ni L,GSE30219,83.0,43.0,-0.0475360642,0.1458211252,E6
+F5,F. Firma con el HR más bajo en cada cohorte compartida (posterior),multinivel (estudio/HR),60,33,Xu S,CGGA_693,237.0,197.0,0.130462324,0.0763867928,E33
+F5,F. Firma con el HR más bajo en cada cohorte compartida (posterior),multinivel (estudio/HR),61,38,Zhou Y,CGGA_693,420.0,197.0,0.3980814321,0.0752802075,E38
+F5,F. Firma con el HR más bajo en cada cohorte compartida (posterior),multinivel (estudio/HR),63,48,Du L,GSE29609,39.0,17.0,0.0222881134,0.225414769,E48
+F5,F. Firma con el HR más bajo en cada cohorte compartida (posterior),multinivel (estudio/HR),88,68,Yi Z,TCGA-ESCA,94.0,32.0,-0.0363284714,0.1670576952,E68
+F5,F. Firma con el HR más bajo en cada cohorte compartida (posterior),multinivel (estudio/HR),91,75,Xu X,GSE13213,117.0,49.0,0.2374026788,0.1127858462,E75
+F5,F. Firma con el HR más bajo en cada cohorte compartida (posterior),multinivel (estudio/HR),93,76,Dong Y,GSE41271,182.0,70.0,0.3840825223,0.1310245536,E76
+F6,F. Sin GSE26712 (posterior),multinivel (estudio/HR),2,3,Wang T,GSE14520,242.0,96.0,0.4112397234,0.0987531484,E3
+F6,F. Sin GSE26712 (posterior),multinivel (estudio/HR),3,11,Zhou Y,GSE13876,157.0,113.0,0.3480757187,0.0988526336,E11
+F6,F. Sin GSE26712 (posterior),multinivel (estudio/HR),6,15,Zhong L,GSE68465,442.0,236.0,0.2179550337,0.0636719592,E15
+F6,F. Sin GSE26712 (posterior),multinivel (estudio/HR),9,15,Zhong L,GSE31210,226.0,35.0,0.3401323311,0.1532634367,E15
+F6,F. Sin GSE26712 (posterior),multinivel (estudio/HR),12,19,Zhou Y,GSE13041,27.0,26.0,0.0389357057,0.2336648578,E19
+F6,F. Sin GSE26712 (posterior),multinivel (estudio/HR),14,25,Jiang W,GSE39582,556.0,187.0,0.2373213772,0.0752003485,E25
+F6,F. Sin GSE26712 (posterior),multinivel (estudio/HR),15,28,Jin T,GSE52903,55.0,21.0,0.550684496,0.2120499488,E28
+F6,F. Sin GSE26712 (posterior),multinivel (estudio/HR),27,8,Shang N,ICGC LIRI-JP,203.0,35.0,0.7628758996,0.1761501336,E8
+F6,F. Sin GSE26712 (posterior),multinivel (estudio/HR),42,32,Ren L,E-MTAB-1980,101.0,23.0,0.8314861158,0.1803091428,E32
+F6,F. Sin GSE26712 (posterior),multinivel (estudio/HR),43,33,Xu S,METABRIC,1979.0,1143.0,0.1637186439,0.0308137006,E33
+F6,F. Sin GSE26712 (posterior),multinivel (estudio/HR),44,33,Xu S,GSE103479,155.0,60.0,0.2556411104,0.1472066939,E33
+F6,F. Sin GSE26712 (posterior),multinivel (estudio/HR),45,33,Xu S,GSE17538,232.0,93.0,0.0950040208,0.1097277919,E33
+F6,F. Sin GSE26712 (posterior),multinivel (estudio/HR),46,33,Xu S,GSE13507,165.0,69.0,0.211628907,0.120815113,E33
+F6,F. Sin GSE26712 (posterior),multinivel (estudio/HR),47,33,Xu S,GSE84437,431.0,207.0,0.0620554569,0.069860401,E33
+F6,F. Sin GSE26712 (posterior),multinivel (estudio/HR),48,33,Xu S,GSE72094,398.0,113.0,0.3508551419,0.0968867941,E33
+F6,F. Sin GSE26712 (posterior),multinivel (estudio/HR),49,33,Xu S,GSE30219,181.0,121.0,0.1844881924,0.0915784889,E33
+F6,F. Sin GSE26712 (posterior),multinivel (estudio/HR),60,33,Xu S,CGGA_693,237.0,197.0,0.130462324,0.0763867928,E33
+F6,F. Sin GSE26712 (posterior),multinivel (estudio/HR),61,38,Zhou Y,CGGA_693,420.0,197.0,0.3980814321,0.0752802075,E38
+F6,F. Sin GSE26712 (posterior),multinivel (estudio/HR),63,48,Du L,GSE29609,39.0,17.0,0.0222881134,0.225414769,E48
+F6,F. Sin GSE26712 (posterior),multinivel (estudio/HR),88,68,Yi Z,TCGA-ESCA,94.0,32.0,-0.0363284714,0.1670576952,E68
+F6,F. Sin GSE26712 (posterior),multinivel (estudio/HR),91,75,Xu X,GSE13213,117.0,49.0,0.2374026788,0.1127858462,E75
+F6,F. Sin GSE26712 (posterior),multinivel (estudio/HR),93,76,Dong Y,GSE41271,182.0,70.0,0.3840825223,0.1310245536,E76
+D5,"D. Con Zhou Y 2023, gliomas de todos los grados, sin 19m (posterior)",multinivel (estudio/HR),6d,6,Ni L,GSE68465,432.0,229.0,0.421338457264455,0.141589007210137,E6
+D5,"D. Con Zhou Y 2023, gliomas de todos los grados, sin 19m (posterior)",multinivel (estudio/HR),6f,6,Ni L,GSE30219,83.0,43.0,1.25447578649904,0.374088883212786,E6
+D5,"D. Con Zhou Y 2023, gliomas de todos los grados, sin 19m (posterior)",multinivel (estudio/HR),6h,6,Ni L,GSE31210,226.0,35.0,1.17371976115492,0.367648214536557,E6
+D5,"D. Con Zhou Y 2023, gliomas de todos los grados, sin 19m (posterior)",multinivel (estudio/HR),19n,19,Zhou Y,GSE13041,25.0,,0.755022584278033,0.443996473173598,E19
+D5,"D. Con Zhou Y 2023, gliomas de todos los grados, sin 19m (posterior)",multinivel (estudio/HR),24d,24,Zhang X,TCGA-ESCA,80.0,,1.16938135955632,0.470664281568078,E24
+D5,"D. Con Zhou Y 2023, gliomas de todos los grados, sin 19m (posterior)",multinivel (estudio/HR),28c,28,Jin T,GSE52903,55.0,,1.33500106673234,0.48803257905979,E28
+D5,"D. Con Zhou Y 2023, gliomas de todos los grados, sin 19m (posterior)",multinivel (estudio/HR),29c,29,Chen R,GSE84433,355.0,,0.636576829071551,0.172054859068314,E29
+D5,"D. Con Zhou Y 2023, gliomas de todos los grados, sin 19m (posterior)",multinivel (estudio/HR),32c,32,Ren L,E-MTAB-1980,99.0,23.0,1.27675847405158,0.649943088206094,E32
+D5,"D. Con Zhou Y 2023, gliomas de todos los grados, sin 19m (posterior)",multinivel (estudio/HR),32e,32,Ren L,CheckMate 009/010/025 (Braun 2020),167.0,,0.536493370514569,0.193695658945023,E32
+D5,"D. Con Zhou Y 2023, gliomas de todos los grados, sin 19m (posterior)",multinivel (estudio/HR),71e,71,Xu J,Chaohu RT-qPCR (Xu 2024),24.0,8.0,1.8531680973567,0.73931618486913,E71
+D5,"D. Con Zhou Y 2023, gliomas de todos los grados, sin 19m (posterior)",multinivel (estudio/HR),75b,75,Xu X,GSE13213,117.0,49.0,0.970778917158225,0.305370500377899,E75
+D5,"D. Con Zhou Y 2023, gliomas de todos los grados, sin 19m (posterior)",multinivel (estudio/HR),38d,38,Zhou Y,CGGA_325,313.0,,1.22377543162212,0.146588923552196,E38
+D5,"D. Con Zhou Y 2023, gliomas de todos los grados, sin 19m (posterior)",multinivel (estudio/HR),38e,38,Zhou Y,CGGA_693,657.0,,0.920282753143693,0.103849439753869,E38
+D6,D. Sin cortes óptimos ni la cohorte de 24 pacientes (posterior),multinivel (estudio/HR),19m,19,Zhou Y,CGGA_693,237.0,,0.415515443961666,0.144212706390322,E19
+D6,D. Sin cortes óptimos ni la cohorte de 24 pacientes (posterior),multinivel (estudio/HR),19n,19,Zhou Y,GSE13041,25.0,,0.755022584278033,0.443996473173598,E19
+D6,D. Sin cortes óptimos ni la cohorte de 24 pacientes (posterior),multinivel (estudio/HR),28c,28,Jin T,GSE52903,55.0,,1.33500106673234,0.48803257905979,E28
+D6,D. Sin cortes óptimos ni la cohorte de 24 pacientes (posterior),multinivel (estudio/HR),32c,32,Ren L,E-MTAB-1980,99.0,23.0,1.27675847405158,0.649943088206094,E32
+D6,D. Sin cortes óptimos ni la cohorte de 24 pacientes (posterior),multinivel (estudio/HR),32e,32,Ren L,CheckMate 009/010/025 (Braun 2020),167.0,,0.536493370514569,0.193695658945023,E32

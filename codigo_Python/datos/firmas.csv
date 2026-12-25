@@ -1,0 +1,273 @@
+estudio,gen,coeficiente,origen
+2,FGG,0.0535,recuperado por regresión del score publicado por paciente (R2 = 0.96)
+2,COL11A1,0.0691,recuperado por regresión del score publicado por paciente (R2 = 0.96)
+2,KIF14,0.0561,recuperado por regresión del score publicado por paciente (R2 = 0.96)
+2,TNS4,0.0299,recuperado por regresión del score publicado por paciente (R2 = 0.96)
+2,RHOV,0.0258,recuperado por regresión del score publicado por paciente (R2 = 0.96)
+2,SOX2,-0.0536,recuperado por regresión del score publicado por paciente (R2 = 0.96)
+2,TMEM130,-0.0926,recuperado por regresión del score publicado por paciente (R2 = 0.96)
+2,CXCL17,-0.049,recuperado por regresión del score publicado por paciente (R2 = 0.96)
+2,WIF1,-0.0169,recuperado por regresión del score publicado por paciente (R2 = 0.96)
+3,STC2,0.192025861858049,publicado
+3,CCNA2,0.164522570871041,publicado
+3,SERPINE1,0.0942345591963748,publicado
+3,PBK,0.151623718743126,publicado
+3,SLC6A1,-0.120172055823625,publicado
+5,COL5A2,0.12456,publicado
+5,SCG2,0.1913,publicado
+6,ACTB,0.43,publicado
+6,FLNB,0.248,publicado
+6,NCKAP1,0.408,publicado
+6,SLC3A2,0.336,publicado
+6,SLC7A11,0.153,publicado
+8,SLC7A11,0.35587,publicado
+8,RAC1,0.39395,publicado
+8,RPN1,0.58464,publicado
+8,WASF2,0.24345,publicado
+8,INF2,0.26576,publicado
+8,ACTB,-0.42347,publicado
+8,CD2AP,0.03096,publicado
+11,IFNB1,-0.4029086,publicado
+11,IGF2,0.2958303,publicado
+11,CD40LG,-0.3709597,publicado
+11,IL1B,0.2803076,publicado
+11,IL21,-0.3618734,publicado
+11,CD38,-0.5388026,publicado
+15,FGA,0.03223269,publicado
+15,GSTA1,-0.07487323,publicado
+15,PI3,0.03419497,publicado
+15,RNASE1,-0.04274036,publicado
+15,TXNRD1,0.11154829,publicado
+19,CD276,0.175,publicado
+19,TNFRSF14,0.032,publicado
+19,TNFSF14,0.12,publicado
+19,TNFSF4,0.199,publicado
+19,CD40,0.068,publicado
+19,TNFRSF18,0.036,publicado
+20,ACKR3,0.28286,publicado
+20,MMP9,0.15249,publicado
+20,PDGFD,0.25586,publicado
+20,PSMB8,-0.3538,publicado
+20,PTPN6,-0.3424,publicado
+20,SDC2,-0.20622,publicado
+20,SRC,-0.28076,publicado
+20,TNFRSF12A,0.15415,publicado
+24,PLA2G3,-0.0408777770054639,publicado
+24,TSPAN2,0.129552453050212,publicado
+24,LDHD,-0.0306569525078317,publicado
+24,PAGE1,-0.0307708458875278,publicado
+24,TMPRSS11E,-0.0118258735625092,publicado
+24,NKAIN2,-0.0169467967600925,publicado
+24,PLA2G4A,-0.111288936388811,publicado
+24,PYROXD2,0.10341543327457,publicado
+24,CNTN1,-0.0811084517504579,publicado
+24,SPRR4,-0.012175650239528,publicado
+24,TLDC2,-0.0530741811661962,publicado
+24,ISL1,0.00907394814271503,publicado
+24,PTGS2,-0.00337995214635402,publicado
+24,DLK1,-0.0422476394195441,publicado
+24,ATP8B3,-0.0505582772279708,publicado
+24,COL22A1,0.0431952962889701,publicado
+24,ABCA4,0.0977266256856891,publicado
+24,FAM110C,0.0943087131900304,publicado
+24,SLCO1B3,-0.0248740526803297,publicado
+25,RAB7A,0.5424,publicado
+25,SLC7A11,-0.1034,publicado
+25,INF2,0.3091,publicado
+25,FLNA,0.0234,publicado
+25,OXSM,-0.2975,publicado
+28,MED27,-0.67447,publicado
+28,NDRG2,-0.22433,publicado
+28,NDUFA11,-0.15608,publicado
+28,MAFK,0.01603,publicado
+28,LAMC1,0.0438,publicado
+28,SEPT10,0.06226,publicado
+28,IGF2R,0.29491,publicado
+28,YWHAG,0.38105,publicado
+29,PRICKLE1,0.0256562953881848,publicado
+29,NRP1,0.0424511604781294,publicado
+29,APOD,0.00671025017960794,publicado
+29,MISP3,-0.0721605884041815,publicado
+29,SERPINE1,0.0692929334560228,publicado
+30,LOXL1,0.13976,"aproximado, leído en la figura 4D del artículo"
+30,LOXL4,0.17589,"aproximado, leído en la figura 4D del artículo"
+30,SP6,0.16617,"aproximado, leído en la figura 4D del artículo"
+32,TEK,-0.14807,publicado
+32,TNFSF14,0.108541,publicado
+32,POPDC3,0.266526,publicado
+32,ITPKA,0.153862,publicado
+32,CRABP2,0.121762,publicado
+32,UCN,0.228253,publicado
+32,KISS1,0.225723,publicado
+32,SAA1,0.048607,publicado
+33,SLC7A11,0.089,publicado
+33,NDUFS1,0.2,publicado
+33,NDUFA11,-0.374,publicado
+33,NUBPL,-0.106,publicado
+33,NCKAP1,0.1,publicado
+33,RPN1,0.154,publicado
+33,ACTN4,0.2,publicado
+33,ACTB,0.386,publicado
+33,CD2AP,-0.073,publicado
+33,FLNA,0.039,publicado
+33,FLNB,-0.227,publicado
+33,INF2,0.185,publicado
+33,IQGAP1,-0.14,publicado
+33,MYL6,0.208,publicado
+34,UCP2,-0.0177,"publicado en el suplemento, redondeado a 4 decimales"
+34,TMX4,-0.1029,"publicado en el suplemento, redondeado a 4 decimales"
+34,WWTR1,-0.0065,"publicado en el suplemento, redondeado a 4 decimales"
+34,CDH19,-0.0834,"publicado en el suplemento, redondeado a 4 decimales"
+34,CD79A,-0.0969,"publicado en el suplemento, redondeado a 4 decimales"
+34,ITGA10,-0.0344,"publicado en el suplemento, redondeado a 4 decimales"
+34,IFI27,-0.0924,"publicado en el suplemento, redondeado a 4 decimales"
+34,TYRP1,0.0285,"publicado en el suplemento, redondeado a 4 decimales"
+38,ABI3,1.656,publicado
+38,APOBEC3C,1.041,publicado
+38,CD53,0.949,publicado
+38,RNASE6,0.851,publicado
+38,OLFML3,0.276,publicado
+38,HLA-DRB1,-0.222,publicado
+38,TYROBP,-0.942,publicado
+38,SIGLEC10,-1.201,publicado
+38,TNFAIP8L2,-1.763,publicado
+39,APOBEC3C,1.56709174,publicado
+39,GLUD1,-3.2556028,publicado
+39,KIAA1671,-2.0800874,publicado
+39,KIF4A,1.08729963,publicado
+39,RPL3,-7.9141641,publicado
+39,TAGLN2,1.83720741,publicado
+39,TSPAN31,1.89252831,publicado
+41,CAPZB,0.3279,publicado
+41,LRPPRC,0.4764,publicado
+41,GYS1,0.0356,publicado
+41,SLC7A11,0.1024,publicado
+41,RPN1,0.1483,publicado
+48,CD276,0.007,publicado
+48,CD80,0.142,publicado
+48,CD86,0.007,publicado
+48,HLA-E,-0.002,publicado
+48,LAG3,0.047,publicado
+48,PDCD1LG2,0.047,publicado
+48,PVR,0.004,publicado
+48,TIGIT,0.009,publicado
+48,TNFRSF4,0.051,publicado
+49,LCAT,-0.05847,publicado
+49,TRIM55,-0.02276,publicado
+49,GHR,-0.02275,publicado
+49,OGN,-0.01317,publicado
+49,TCP10L,-0.01217,publicado
+49,DNASE1L3,-0.0027,publicado
+49,GAGE1,0.00039,publicado
+49,PPP2R2C,0.0009,publicado
+49,TNFRSF11B,0.00413,publicado
+49,IL8,0.00576,publicado
+49,TREM1,0.00878,publicado
+49,SLC2A1,0.01065,publicado
+49,SCIN,0.01942,publicado
+49,AKR1B15,0.02512,publicado
+49,MMP1,0.02715,publicado
+49,CORIN,0.03276,publicado
+49,SLC1A5,0.0385,publicado
+49,GAGE4,0.0627,publicado
+49,NEIL3,0.06288,publicado
+50,SLC7A11,0.229,publicado
+50,MATN3,0.2,publicado
+50,CLEC3B,-0.434,publicado
+50,CCNJL,0.391,publicado
+50,PON1,-0.104,publicado
+52,ERO1A,0.2249586,publicado
+52,GAPDH,0.1896544,publicado
+52,TFAP2A,0.1241279,publicado
+52,CDK5R1,0.1281776,publicado
+52,CX3CR1,-0.1197703,publicado
+56,ERO1A,0.2700271372130602,aproximado: ln(HR) del Cox multivariado de la figura 4C
+56,KRT18,0.23111172096338664,aproximado: ln(HR) del Cox multivariado de la figura 4C
+56,GALNT2,0.36464311358790924,aproximado: ln(HR) del Cox multivariado de la figura 4C
+56,PPIA,0.35065687161316933,aproximado: ln(HR) del Cox multivariado de la figura 4C
+56,CAPN12,-0.15082288973458366,aproximado: ln(HR) del Cox multivariado de la figura 4C
+59,MGAT5B,0.00068,publicado
+59,SEMA6A,0.05199,publicado
+59,OCA2,0.03466,publicado
+59,SRGN,-0.12988,publicado
+59,GPR143,0.03095,publicado
+59,FGL2,-0.0166,publicado
+59,PTPRC,-0.03695,publicado
+59,CDH3,0.01336,publicado
+61,FLNC,0.1570037488096647,aproximado: ln(HR) del Cox multivariado de la figura 7C (TYMS: centro de su IC)
+61,IER5L,0.14842000511827322,aproximado: ln(HR) del Cox multivariado de la figura 7C (TYMS: centro de su IC)
+61,TFAP2A,0.10436001532424286,aproximado: ln(HR) del Cox multivariado de la figura 7C (TYMS: centro de su IC)
+61,TYMS,0.11332868530700327,aproximado: ln(HR) del Cox multivariado de la figura 7C (TYMS: centro de su IC)
+61,CCND2,-0.09431067947124129,aproximado: ln(HR) del Cox multivariado de la figura 7C (TYMS: centro de su IC)
+61,CHRNA5,0.08617769624105241,aproximado: ln(HR) del Cox multivariado de la figura 7C (TYMS: centro de su IC)
+61,CXCL13,-0.05129329438755058,aproximado: ln(HR) del Cox multivariado de la figura 7C (TYMS: centro de su IC)
+61,SLC7A11,0.08617769624105241,aproximado: ln(HR) del Cox multivariado de la figura 7C (TYMS: centro de su IC)
+63,RDH16,-0.15782408519356722,aproximado: ln(HR) del Cox multivariado de la figura 5F
+63,SPP2,-0.12556322297534575,aproximado: ln(HR) del Cox multivariado de la figura 5F
+63,CDCA8,0.681074599325676,aproximado: ln(HR) del Cox multivariado de la figura 5F
+68,AL359706.1,1.02224,publicado
+68,AC025774.1,0.36626,publicado
+68,AC011840.1,-0.17434,publicado
+68,AC021683.3,-0.53773,publicado
+68,AC079768.3,-0.36812,publicado
+68,AL121904.1,-0.49455,publicado
+69,POU4F1,0.512,publicado
+69,KIF7,0.176,publicado
+69,DPP7,0.142,publicado
+69,NECAB2,0.038,publicado
+69,MAP2,0.171,publicado
+69,ASB6,0.129,publicado
+69,TFAP2C,0.009,publicado
+69,ZNF160,0.012,publicado
+69,JDP2,0.039,publicado
+69,FAM219B,0.003,publicado
+69,GDI1,0.048,publicado
+69,GPC1,0.002,publicado
+69,SLC35G2,0.01,publicado
+70,CENPH,0.253155354,publicado
+70,FNDC3B,0.501529364,publicado
+70,SDE2,-0.297886094,publicado
+70,FAM86B1,0.259154672,publicado
+70,GPR61,-0.051920173,publicado
+70,EVI2B,0.066170134,publicado
+70,LMO7,0.207375531,publicado
+70,SLC1A6,-0.028239197,publicado
+70,SLC25A23,-0.113682131,publicado
+70,MGAT2,0.021649842,publicado
+70,FAM126A,0.105780425,publicado
+70,XPOT,-0.077528404,publicado
+70,UBE2D2,0.367585357,publicado
+70,CCDC149,-0.013519964,publicado
+70,CPM,0.078517917,publicado
+70,SNX10,0.00936998,publicado
+70,ARC,0.073588875,publicado
+70,DDIT4,-0.038671775,publicado
+70,HNRNPA1,-0.242454092,publicado
+70,SGCD,-0.060854205,publicado
+70,SLCO1C1,-0.033271968,publicado
+71,SLC7A11,0.0916,publicado
+71,RPN1,0.3376,publicado
+71,GYS1,0.2079,publicado
+75,TXNRD1,0.00549553449097161,publicado
+75,CPS1,0.0323723067349041,publicado
+75,S100P,0.014516921557697,publicado
+75,SCGB3A1,-0.00605047849318438,publicado
+75,CYP24A1,0.0078453766954979,publicado
+75,NAPSA,-0.0587583045292755,publicado
+76,PPP1R14B,1.688,publicado
+76,PLEK2,0.778,publicado
+76,RHOV,0.513,publicado
+76,C1QTNF6,0.649,publicado
+78,KCNK1,0.12,publicado
+78,LGR4,0.275,publicado
+78,CD69,-0.224,publicado
+78,CX3CR1,-0.326,publicado
+78,LARGE2,-0.247,publicado
+78,MT1A,0.158,publicado
+78,CHPF,0.206,publicado
+79,FTH1,-0.178977181838147,publicado
+79,G6PD,0.203421627375275,publicado
+79,PML,-0.537653732806195,publicado
+79,SLC1A5,0.14649163633218,publicado
+79,SLC7A11,0.145028457083383,publicado
+79,STMN1,0.190272995477894,publicado

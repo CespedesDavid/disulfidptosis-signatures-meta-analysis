@@ -1,0 +1,103 @@
+fila,estudio,cohorte,clave,seleccion,escala
+2,3,GSE14520,GSE14520,,depositada
+3,11,GSE13876,GSE13876,,depositada
+4,11,GSE26712,GSE26712,,depositada
+5,15,GSE72094,GSE72094,,depositada
+6,15,GSE68465,GSE68465,,log2(x+1)
+7,6,GSE68465,GSE68465,,log2(x+1)
+8,15,GSE37745,GSE37745,histology=adeno,depositada
+9,15,GSE31210,GSE31210,,log2(x+1)
+10,6,GSE30219,GSE30219,histology=ADC,depositada
+11,6,GSE31210,GSE31210,,log2(x+1)
+12,19,GSE13041,GSE13041,,log2(x+1)
+13,20,GSE32894,GSE32894,,depositada
+14,25,GSE39582,GSE39582,,depositada
+15,28,GSE52903,GSE52903,,depositada
+16,29,GSE84433,GSE84433,,"log2(max(x,1))"
+17,30,GSE74187,GSE74187,,depositada
+18,19,CGGA_693,CGGA_693,Histology=GBM|rGBM,log2(x+1)
+19,5,GSE32548,GSE32548,,depositada
+20,2,GSE30219,GSE30219,histology=ADC|SQC|BAS,depositada
+21,2,GSE50081,GSE50081,,depositada
+22,2,GSE41271,GSE41271,,depositada
+23,2,GSE31210,GSE31210,,log2(x+1)
+24,2,GSE29013,GSE29013,,depositada
+25,2,GSE3141,GSE3141,,log2(x+1)
+26,2,TCGA-LUAD+TCGA-LUSC,score_publicado_2,,depositada
+27,8,ICGC LIRI-JP,ICGC_LIRI_JP,,depositada
+28,3,ICGC LIRI-JP,ICGC_LIRI_JP,,depositada
+29,24,TCGA-ESCA,TCGA:esca,tipo_detallado=Esophageal Squamous Cell Carcinoma,log2(x+1)
+30,3,TCGA-LIHC,TCGA_LIHC,,log2(x+1)
+31,8,TCGA-LIHC,TCGA_LIHC,,log2(x+1)
+32,5,TCGA-BLCA,TCGA:blca,,log2(x+1)
+33,20,TCGA-BLCA,TCGA:blca,,log2(x+1)
+34,11,TCGA-OV,TCGA:ov,,log2(x+1)
+35,6,TCGA-LUAD,TCGA:luad,,log2(x+1)
+36,15,TCGA-LUAD,TCGA:luad,,log2(x+1)
+37,25,TCGA-COAD,TCGA:coadread,tipo_detallado=Colon Adenocarcinoma|Mucinous Adenocarcinoma of the Colon and Rectum,log2(x+1)
+38,19,TCGA-GBM,TCGA:gbm,,log2(x+1)
+39,30,TCGA-GBM,TCGA:gbm,,log2(x+1)
+40,28,TCGA-CESC,TCGA:cesc,,log2(x+1)
+41,29,TCGA-STAD,TCGA:stad,,log2(x+1)
+42,32,E-MTAB-1980,E_MTAB_1980,,depositada
+43,33,METABRIC,METABRIC,,depositada
+44,33,GSE103479,GSE103479,,depositada
+45,33,GSE17538,GSE17538,,depositada
+46,33,GSE13507,GSE13507,,depositada
+47,33,GSE84437,GSE84437,,"log2(max(x,1))"
+48,33,GSE72094,GSE72094,,depositada
+49,33,GSE30219,GSE30219,histology=ADC|SQC|BAS,depositada
+50,33,GSE32894,GSE32894,,depositada
+51,33,GSE17118,GSE17118,,"log2(max(x,0.01))"
+52,32,TCGA-KIRC,TCGA:kirc,,log2(x+1)
+53,33,TCGA-BRCA,TCGA:brca,,log2(x+1)
+54,34,GSE65904,GSE65904,,"log2(max(x,1))"
+55,34,TCGA-SKCM,score_publicado_34,,depositada
+56,38,TCGA-LGG,TCGA:lgg,,log2(x+1)
+57,39,TCGA-LGG+TCGA-GBM,TCGA:lgg+gbm,,log2(x+1)
+58,41,GSE14520,GSE14520,VHB=sí,depositada
+59,41,TCGA-LIHC,TCGA_LIHC,VHB=sí,log2(x+1)
+60,33,CGGA_693,CGGA_693,Histology=GBM|rGBM,log2(x+1)
+61,38,CGGA_693,CGGA_693,Grade=WHO II|WHO III,log2(x+1)
+62,39,CGGA_693,CGGA_693,,log2(x+1)
+63,48,GSE29609,GSE29609,,signo invertido
+64,48,TCGA-KIRC,TCGA:kirc,,log2(x+1)
+65,49,ICGC LIRI-JP,ICGC_LIRI_JP,,depositada
+66,49,TCGA-LIHC,TCGA_LIHC,,log2(x+1)
+67,50,ICGC LIRI-JP,ICGC_LIRI_JP,,depositada
+68,50,TCGA-LIHC,TCGA_LIHC,,log2(x+1)
+69,52,GSE13213,GSE13213,,depositada
+70,52,GSE68465,GSE68465,,"log2(max(x,1))"
+71,52,GSE72094,GSE72094,,depositada
+72,52,TCGA-LUAD,TCGA:luad,,log2(x+1)
+73,56,GSE30219,GSE30219,histology=ADC,depositada
+74,56,GSE50081,GSE50081,histology=adenocarcinoma,depositada
+75,56,GSE72094,GSE72094,,depositada
+76,56,GSE26939,GSE26939,,depositada
+77,56,TCGA-LUAD,TCGA:luad,,log2(x+1)
+78,59,GSE65904,GSE65904,,"log2(max(x,1))"
+79,59,TCGA-SKCM,TCGA_SKCM,,log2(x+1)
+80,61,GSE41271,GSE41271,,depositada
+81,61,TCGA-LUAD+TCGA-LUSC,TCGA:luad+lusc,,log2(x+1)
+82,63,ICGC LIRI-JP,ICGC_LIRI_JP,,depositada
+83,63,GSE76427,GSE76427,,"log2(max(x,1))"
+84,63,TCGA-LIHC,TCGA_LIHC,,log2(x+1)
+85,69,GSE39582,GSE39582,,depositada
+86,69,TCGA-COAD+TCGA-READ,TCGA:coadread,,log2(x+1)
+87,70,TCGA-LGG+TCGA-GBM,TCGA:lgg+gbm,,log2(x+1)
+88,68,TCGA-ESCA,TCGA_ESCA_lncRNA,tipo_detallado=Esophageal Squamous Cell Carcinoma,depositada
+89,71,TCGA-SARC,TCGA:sarc,,log2(x+1)
+90,71,ICGC BOCA-FR,ICGC_BOCA_FR,,depositada
+91,75,GSE13213,GSE13213,,depositada
+92,75,TCGA-LUAD,TCGA:luad,,log2(x+1)
+93,76,GSE41271,GSE41271,histology=Adenocarcinoma,depositada
+94,76,GSE30219,GSE30219,histology=ADC,depositada
+95,76,TCGA-LUAD,TCGA:luad,,log2(x+1)
+96,78,GSE3141,GSE3141,tipo=A,"log2(max(x,1))"
+97,78,GSE31210,GSE31210,,"log2(max(x,1))"
+98,78,GSE50081,GSE50081,histology=adenocarcinoma,depositada
+99,78,GSE68465,GSE68465,,"log2(max(x,1))"
+100,78,TCGA-LUAD,TCGA:luad,,log2(x+1)
+101,79,GSE14520,GSE14520,,depositada
+102,79,ICGC LIRI-JP,ICGC_LIRI_JP,,depositada
+103,79,TCGA-LIHC,TCGA_LIHC,,log2(x+1)
